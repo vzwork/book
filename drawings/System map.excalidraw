@@ -1,0 +1,44 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://locusmind.com",
+  "elements": [
+    {
+      "id": "KfaQxNGbmiPotzY0OJkcq",
+      "type": "rectangle",
+      "x": 445.02734375,
+      "y": 314.85546875,
+      "width": 331.4609375,
+      "height": 147.81640624999997,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1554244586,
+      "version": 194,
+      "versionNonce": 1100514208,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1795546194205,
+      "link": null,
+      "locked": false
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
